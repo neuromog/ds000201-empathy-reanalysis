@@ -1,0 +1,5 @@
+sample,family,outcome,test,n,n_nonzero_pairs,dep,rest,estimate,ci_lo,ci_hi,stat_name,stat,df,p,es_name,es,t_plus,t_minus,p_holm
+N = 68 (primary),True,"Lapses (RT ≥ 500 ms), count per session",Wilcoxon signed-rank,68,38.0,median 0,median 0,,,,W,341.5,—,0.6561610624828886,rank-biserial r,0.07827260458839407,399.5,341.5,1.0
+N = 68 (primary),True,"Mean reciprocal speed, 1/RT (1/s)",paired t,68,,mean 3.968,mean 3.983,-0.0149319718437628,-0.09864289302430679,0.06877894933678119,t,-0.3560388551684956,67,0.722930126896188,Cohen's d_z,-0.04317605313775576,,,1.0
+"N = 85 (all with both sessions, uncorrected)",False,"Lapses (RT ≥ 500 ms), count per session",Wilcoxon signed-rank,85,44.0,median 0,median 0,,,,W,461.5,—,0.6825839116371721,rank-biserial r,0.06767676767676768,528.5,461.5,
+"N = 85 (all with both sessions, uncorrected)",False,"Mean reciprocal speed, 1/RT (1/s)",paired t,85,,mean 3.994,mean 4.014,-0.020826017103136193,-0.09363497989660234,0.05198294569032995,t,-0.5688148456856554,84,0.570999518885664,Cohen's d_z,-0.061696632444318736,,,

@@ -1,0 +1,33 @@
+PHASE 5 -- NULL CHECK (outcomes replaced with seeded noise -- NOT results)
+==============================================================================
+Analysis sample: N = 68  (Old: 34, Young: 34)
+Excluded by pre-registered QC rules: 3
+
+H1 -- PRIMARY (pre-registered, confirmatory)
+  model: delta_neural_combined ~ Old * IRI_PD_c + dTestTime + Sl_cond_2
+  Age x IRI_PD interaction: b = -0.5837, 95% CI [-1.2970, 0.1296], t(62) = -1.636, p = 0.1069
+  model R^2 = 0.062, N = 68
+
+H2 -- secondary/parallel (behavioral)
+  model: delta_unpleasantness ~ Old * IRI_PD_c + dTestTime + Sl_cond_2
+  Age x IRI_PD interaction: b = -0.1943, 95% CI [-0.9643, 0.5757], t(62) = -0.504, p = 0.6157
+  model R^2 = 0.026, N = 68
+
+Descriptive only -- anterior insula ROI
+  model: delta_neural_ant_insula ~ Old * IRI_PD_c + dTestTime + Sl_cond_2
+  Age x IRI_PD interaction: b = -0.1951, 95% CI [-0.8441, 0.4539], t(62) = -0.601, p = 0.5502
+  model R^2 = 0.031, N = 68
+
+Descriptive only -- aMCC ROI
+  model: delta_neural_amcc ~ Old * IRI_PD_c + dTestTime + Sl_cond_2
+  Age x IRI_PD interaction: b = 0.3552, 95% CI [-0.3839, 1.0944], t(62) = 0.961, p = 0.3404
+  model R^2 = 0.086, N = 68
+
+H3 -- EXPLORATORY (hypothesis-generating only)
+  model: delta_neural_combined ~ delta_unpleasantness * Old
+  delta_unpleasantness: b = 0.2718, p = 0.1019
+  delta_unpleasantness:Old: b = -0.1490, p = 0.5204
+
+Phase 6 -- sensitivity power (independent of outcomes)
+  With N = 68, 5 predictors, alpha = .05 two-sided: 80% power to detect an
+  interaction of f^2 >= 0.119 (Cohen: .02 small, .15 medium, .35 large).

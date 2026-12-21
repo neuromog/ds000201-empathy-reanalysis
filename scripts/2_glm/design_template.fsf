@@ -1,0 +1,157 @@
+# Level-1 GLM, STATS ONLY -- data is already preprocessed (BBR-registered to
+# MNI, smoothed) by our own Phase 1 pipeline, so FEAT's own preprocessing,
+# registration, and smoothing stages are all skipped here.
+set fmri(version) 6.00
+set fmri(inmelodic) 0
+set fmri(level) 1
+
+# 2 : Statistics only (skip preprocessing/registration -- already done)
+set fmri(analysis) 2
+
+set fmri(relative_yn) 0
+set fmri(help_yn) 1
+set fmri(featwatcher_yn) 0
+set fmri(sscleanup_yn) 0
+
+set fmri(outputdir) "%%OUTPUTDIR%%"
+set fmri(tr) %%TR%%
+set fmri(npts) %%NPTS%%
+set fmri(ndelete) 0
+set fmri(tagfirst) 1
+set fmri(multiple) 1
+set fmri(inputtype) 2
+
+set fmri(filtering_yn) 1
+set fmri(brain_thresh) 10
+set fmri(critical_z) 5.3
+set fmri(noise) 0.66
+set fmri(noisear) 0.34
+
+set fmri(mc) 0
+set fmri(sh_yn) 0
+set fmri(regunwarp_yn) 0
+set fmri(st) 0
+set fmri(st_file) ""
+set fmri(bet_yn) 0
+
+# Already smoothed at 5mm in Phase 1 -- do NOT smooth again here.
+set fmri(smooth) 0
+set fmri(norm_yn) 0
+set fmri(perfsub_yn) 0
+
+# High-pass temporal filtering -- ON, matches paradigm_hp below. film_gls
+# itself does not filter; the functional data must be pre-filtered with
+# the same cutoff before running film_gls (the driver script does this).
+set fmri(temphp_yn) 1
+set fmri(templp_yn) 0
+set fmri(paradigm_hp) 100
+
+set fmri(melodic_yn) 0
+set fmri(stats_yn) 1
+set fmri(prewhiten_yn) 1
+
+# Motion parameters (mcflirt .par, 6 columns) added as confound EVs.
+set fmri(motionevs) 1
+set fmri(motionevsbeta) "%%MOTIONPAR%%"
+set fmri(scriptevsbeta) ""
+
+set fmri(robust_yn) 0
+set fmri(mixed_yn) 2
+set fmri(randomisePermutations) 5000
+
+set fmri(poststats_yn) 0
+set fmri(threshmask) ""
+set fmri(thresh) 3
+set fmri(prob_thresh) 0.05
+set fmri(z_thresh) 3.1
+set fmri(zdisplay) 0
+set fmri(zmin) 2
+set fmri(zmax) 8
+set fmri(rendertype) 1
+set fmri(bgimage) 1
+set fmri(tsplot_yn) 1
+
+set fmri(reginitial_highres_yn) 0
+set fmri(reghighres_yn) 0
+set fmri(regstandard_yn) 0
+set fmri(alternateReference_yn) 0
+
+set fmri(paradigm_hp) 100
+set fmri(ncopeinputs) 0
+
+# 4D functional data (already MNI-space, smoothed)
+set feat_files(1) "%%FUNCFILE%%"
+
+set fmri(confoundevs) 0
+
+# ===== EV 1: Pain (Picture-viewing, condition=Pain) =====
+set fmri(evtitle1) "Pain"
+set fmri(shape1) 3
+set fmri(convolve1) 3
+set fmri(convolve_phase1) 0
+set fmri(tempfilt_yn1) 1
+set fmri(deriv_yn1) 0
+set fmri(custom1) "%%EV1_PAIN%%"
+set fmri(ortho1.0) 0
+set fmri(ortho1.1) 0
+set fmri(ortho1.2) 0
+set fmri(ortho1.3) 0
+
+# ===== EV 2: No_Pain (Picture-viewing, condition=No_Pain) =====
+set fmri(evtitle2) "NoPain"
+set fmri(shape2) 3
+set fmri(convolve2) 3
+set fmri(convolve_phase2) 0
+set fmri(tempfilt_yn2) 1
+set fmri(deriv_yn2) 0
+set fmri(custom2) "%%EV2_NOPAIN%%"
+set fmri(ortho2.0) 0
+set fmri(ortho2.1) 0
+set fmri(ortho2.2) 0
+set fmri(ortho2.3) 0
+
+# ===== EV 3: Rating (nuisance -- unpleasantness rating screen) =====
+set fmri(evtitle3) "Rating"
+set fmri(shape3) 3
+set fmri(convolve3) 3
+set fmri(convolve_phase3) 0
+set fmri(tempfilt_yn3) 1
+set fmri(deriv_yn3) 0
+set fmri(custom3) "%%EV3_RATING%%"
+set fmri(ortho3.0) 0
+set fmri(ortho3.1) 0
+set fmri(ortho3.2) 0
+set fmri(ortho3.3) 0
+
+set fmri(evs_orig) 3
+set fmri(evs_real) 3
+set fmri(evs_vox) 0
+
+# ===== Contrast: Pain > No_Pain =====
+set fmri(con_mode_old) orig
+set fmri(con_mode) orig
+set fmri(ncon_orig) 1
+set fmri(ncon_real) 1
+
+set fmri(conpic_real.1) 1
+set fmri(conname_real.1) "Pain_gt_NoPain"
+set fmri(con_real1.1) 1
+set fmri(con_real1.2) -1
+set fmri(con_real1.3) 0
+
+set fmri(conpic_orig.1) 1
+set fmri(conname_orig.1) "Pain_gt_NoPain"
+set fmri(con_orig1.1) 1
+set fmri(con_orig1.2) -1
+set fmri(con_orig1.3) 0
+
+set fmri(conmask1_1) 0
+set fmri(conmask_zerothresh_yn) 0
+
+set fmri(nftests_orig) 0
+set fmri(nftests_real) 0
+
+set fmri(init_initial_highres) ""
+set fmri(init_highres) ""
+set fmri(init_standard) ""
+set fmri(overwrite_yn) 1

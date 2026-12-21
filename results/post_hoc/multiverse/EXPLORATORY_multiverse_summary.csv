@@ -1,0 +1,4 @@
+test,n_specifications,n_p_below_05,pct_p_below_05,median_p,null_mean_pct,null_median_pct,null_95th_pct,perm_share_ge_observed
+E1: mean Δ neural vs 0,96,0,0.0,0.6788544325537668,4.302083333333333,0.0,28.125,1.0
+E2: Old − Young difference in Δ neural,96,0,0.0,0.4234694568719306,5.1625,0.0,41.71874999999996,1.0
+Age × trait interaction on Δ neural,384,6,1.5625,0.5143893130878754,4.190104166666667,1.0416666666666665,18.502604166666657,0.47

@@ -1,0 +1,15 @@
+EXPLORATORY ANALYSES (Section 7b) -- post hoc, hypothesis-generating, NOT confirmatory
+N = 68 (Old 34, Young 34); BH-FDR across 4 tests
+
+E1  Sleep deprivation main effect (mean neural delta vs 0)
+    estimate = -0.111, t(67) = -0.12, p = 0.9047, p_FDR = 0.9101
+E2  Age difference in neural change (Old - Young)
+    estimate = 2.206, t(64) = 1.18, p = 0.2439, p_FDR = 0.9101
+E3  Tamm replication: age difference in unpleasantness change (Old - Young)
+    estimate = 3.555, t(64) = 0.71, p = 0.4830, p_FDR = 0.9101
+E4  Age x Empathic Concern interaction on neural change
+    estimate = 0.435, t(62) = 0.11, p = 0.9101, p_FDR = 0.9101
+
+Descriptive group means of the deltas (deprived - rested):
+  delta_neural_combined: Old: 0.76 (SD 6.77, n=34); Young: -0.99 (SD 8.44, n=34)
+  delta_unpleasantness: Old: 1.84 (SD 24.46, n=34); Young: -1.45 (SD 15.90, n=34)
